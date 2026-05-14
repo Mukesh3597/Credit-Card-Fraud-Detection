@@ -14,7 +14,7 @@ df = clean_data(df)
 
 # Feature Engineering
 df = create_features(df)
-df = df.sample(50000, random_state=42)
+df = df.sample(1000, random_state=42)
 
 # Features and Target
 X = df.drop("is_fraud", axis=1)
